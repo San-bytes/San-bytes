@@ -1,9 +1,5 @@
 
 
-<!-- ================================================================= -->
-<!--                         HERO SECTION                             -->
-<!-- ================================================================= -->
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:020617,40:0F172A,75:1E3A8A,100:2563EB&height=200&section=header&text=PRASANNASHREE%20B&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=DATA%20SCIENCE%20%E2%80%A2%20MACHINE%20LEARNING%20%E2%80%A2%20COMPUTER%20VISION&descAlignY=64&descSize=16&animation=fadeIn" width="100%"/>
@@ -38,10 +34,6 @@
 
 <br/>
 
-<!-- ================================================================= -->
-<!--                   EXECUTIVE HIGHLIGHT TILES                       -->
-<!-- ================================================================= -->
-
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
@@ -70,10 +62,6 @@ ArcFace biometric face verification, real-time video streaming, and Power BI ent
 </table>
 
 ---
-
-<!-- ================================================================= -->
-<!--                      TECHNICAL COMPETENCIES                       -->
-<!-- ================================================================= -->
 
 <div align="center">
 
@@ -140,17 +128,11 @@ ArcFace biometric face verification, real-time video streaming, and Power BI ent
 
 ---
 
-<!-- ================================================================= -->
-<!--                     FEATURED CASE STUDIES                         -->
-<!-- ================================================================= -->
-
 <div align="center">
 
 ## 🚀 Engineering Case Studies
 
-<p>
-Real-world predictive models, computer vision prototypes, and data intelligence workflows.
-</p>
+<p>Real-world predictive models, computer vision prototypes, and data intelligence workflows.</p>
 
 </div>
 
@@ -195,13 +177,13 @@ flowchart LR
 
 Subscription business retention model tackling severe target class imbalance. Applied **SMOTE exclusively on training data** to prevent data leakage and evaluated ensemble classifiers against business recall priorities.
 
-```
+```text
 [Raw Telecom Data] ➔ [One-Hot Encoding] ➔ [Stratified Train Split] ➔ [SMOTE 50:50 Resampling] ➔ [Random Forest + GridSearchCV] ➔ [Decision Threshold Tuning]
 ```
 
 | Evaluation Metric | Baseline Random Forest | Random Forest + SMOTE | SMOTE + Threshold (0.35) |
 |:---|:---:|:---:|:---:|
-| **Churn Recall (Class 1)** | 48% *(missed >50% churners)* | **68% (+20% gain)** | **83.2% (retention prioritized)** |
+| **Churn Recall (Class 1)** | 48% | **68%** | **83.2%** |
 | **Overall Accuracy** | 78.3% | 75.9% | 71.4% |
 
 - **Key Takeaway:** In subscription churn, missing an at-risk customer costs more than a false alarm. SMOTE combined with custom probability thresholds successfully captured over 83% of churners.
@@ -284,31 +266,23 @@ Active research project exploring **few-shot visual anomaly detection** on the M
 
 ---
 
-<!-- ================================================================= -->
-<!--                      GITHUB ACTIVITY DASHBOARD                    -->
-<!-- ================================================================= -->
-
 <div align="center">
 
 ## 📊 GitHub Analytics
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=San-bytes&show_icons=true&hide_border=false&border_color=2563EB&bg_color=0B132B&title_color=60A5FA&icon_color=38BDF8&text_color=E2E8F0" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=San-bytes&show_icons=true&hide_border=false&border_color=2563EB&bg_color=0B132B&title_color=60A5FA&icon_color=38BDF8&text_color=FFFFFF&ring_color=38BDF8" width="48%"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=San-bytes&layout=compact&hide_border=false&border_color=2563EB&bg_color=0B132B&title_color=60A5FA&text_color=E2E8F0" width="38%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=San-bytes&layout=compact&hide_border=false&border_color=2563EB&bg_color=0B132B&title_color=60A5FA&text_color=FFFFFF" width="38%"/>
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=San-bytes&hide_border=false&border=2563EB&background=0B132B&ring=2563EB&fire=38BDF8&currStreakLabel=60A5FA" width="60%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=San-bytes&theme=dark&hide_border=false&background=0B132B&border=2563EB&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=60A5FA&sideLabels=E2E8F0&dates=CBD5E1" width="60%"/>
 
 </div>
 
 ---
-
-<!-- ================================================================= -->
-<!--                      OPEN TO OPPORTUNITIES                        -->
-<!-- ================================================================= -->
 
 <div align="center">
 
@@ -331,10 +305,6 @@ Actively exploring roles and internships where I can contribute to predictive mo
 </div>
 
 ---
-
-<!-- ================================================================= -->
-<!--                         LET'S CONNECT                             -->
-<!-- ================================================================= -->
 
 <div align="center">
 
@@ -369,4 +339,3 @@ Feel free to reach out to discuss machine learning systems, computer vision rese
 </p>
 
 </div>
-
