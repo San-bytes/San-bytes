@@ -1,732 +1,433 @@
-<!-- ========================================================= -->
-<!--                     HERO / INTRO                         -->
-<!-- ========================================================= -->
+<!-- ================================================================= -->
+<!--                         HERO SECTION                             -->
+<!-- ================================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:0F172A,70:1E3A8A,100:2563EB&height=230&section=header&text=PRASANNASHREE%20B&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20MACHINE%20LEARNING%20%7C%20AI%20SYSTEMS&descAlignY=62&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:020617,40:0F172A,75:1E3A8A,100:2563EB&height=200&section=header&text=PRASANNASHREE%20B&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=DATA%20SCIENCE%20%E2%80%A2%20MACHINE%20LEARNING%20%E2%80%A2%20COMPUTER%20VISION&descAlignY=64&descSize=16&animation=fadeIn" width="100%"/>
 
-<br>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&lines=Building+Predictive+Pipelines+%26+Computer+Vision+Systems;ArcFace+Biometric+Authentication+%E2%80%A2+Flask+%2B+OpenCV;Handling+Class+Imbalance+with+SMOTE+%E2%80%A2+Scikit-Learn;Turning+Complex+Data+into+Measurable+Outcomes+%F0%9F%9A%80" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=800&lines=Data+Science+%26+Machine+Learning+Enthusiast;Python+%7C+SQL+%7C+Predictive+Modeling;Computer+Vision+%7C+Deep+Learning+%7C+Power+BI;Turning+Data+into+Intelligent+Solutions+%F0%9F%9A%80" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/prasanna-shree-a3b890389/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/San-bytes">
+    <img src="https://img.shields.io/badge/GitHub-Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;
+  <a href="mailto:prasannashree.a@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Get_in_Touch-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
-<br><br>
-
-<a href="https://github.com/San-bytes">
-<img src="https://img.shields.io/badge/GitHub-San--bytes-111827?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/prasanna-shree-a3b890389/">
-<img src="https://img.shields.io/badge/LinkedIn-Prasannashree%20B-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:prasannashree.a@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=San-bytes&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS"/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=San-bytes&style=flat-square&color=2563EB&label=PORTFOLIO+VIEWS"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Status-Open_to_Roles-10B981?style=flat-square" alt="Status"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/Location-Bangalore%2C_India-64748B?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
+</p>
 
 </div>
 
----
+<br/>
 
-<!-- ========================================================= -->
-<!--                    PROFILE SNAPSHOT                      -->
-<!-- ========================================================= -->
+<!-- ================================================================= -->
+<!--                   EXECUTIVE HIGHLIGHT TILES                       -->
+<!-- ================================================================= -->
 
-<table>
-<tr>
-
-<td width="60%" valign="top">
-
-<h2>👋 Hello, I'm Prasannashree</h2>
-
-<p>
-🎓 Currently pursuing <strong>MCA – Data Science</strong> at
-<strong>Alliance University, Bangalore</strong>.
-</p>
-
-<p>
-I focus on the full lifecycle of data-driven systems: exploring data distributions, handling severe class imbalance, engineering domain features, building computer vision prototypes, and deploying predictive machine learning models.
-</p>
-
-<p>
-My current areas of focus include:
-</p>
-
-<ul>
-<li>🐍 Python, Data Wrangling & Pipeline Design</li>
-<li>🤖 Supervised Machine Learning & Imbalanced Learning (SMOTE)</li>
-<li>👁️ Computer Vision & Biometric Authentication (ArcFace, OpenCV)</li>
-<li>📊 Business Intelligence, KPI Modeling & Power BI</li>
-<li>🗄️ SQL, MySQL & SQLite</li>
-<li>🧠 Deep Learning, NLP & Generative AI API Integrations</li>
-</ul>
-
-</td>
-
-<td width="40%" valign="top">
-
-<h2>⚡ Profile Snapshot</h2>
-
-<table>
-
-<tr>
-<td>🎓</td>
-<td><strong>Education</strong></td>
-<td>MCA – Data Science</td>
-</tr>
-
-<tr>
-<td>🏛️</td>
-<td><strong>University</strong></td>
-<td>Alliance University</td>
-</tr>
-
-<tr>
-<td>📍</td>
-<td><strong>Location</strong></td>
-<td>Bangalore, India</td>
-</tr>
-
-<tr>
-<td>🐍</td>
-<td><strong>Primary</strong></td>
-<td>Python</td>
-</tr>
-
-<tr>
-<td>🤖</td>
-<td><strong>Focus</strong></td>
-<td>Machine Learning & CV</td>
-</tr>
-
-<tr>
-<td>📊</td>
-<td><strong>Analytics</strong></td>
-<td>Power BI & Pandas</td>
-</tr>
-
-<tr>
-<td>🗄️</td>
-<td><strong>Database</strong></td>
-<td>MySQL / SQLite</td>
-</tr>
-
-<tr>
-<td>💼</td>
-<td><strong>Open To</strong></td>
-<td>Roles & Opportunities</td>
-</tr>
-
-</table>
-
-</td>
-
-</tr>
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🎓 Academic Background</h4>
+      <p>
+        <strong>MCA – Data Science</strong><br/>
+        Alliance University, Bangalore<br/>
+        <small>Core focus on machine learning theory, statistics, and applied computer vision.</small>
+      </p>
+    </td>
+    <td width="34%" valign="top">
+      <h4>⚙️ Engineering Strengths</h4>
+      <p>
+        <strong>Applied ML & Data Pipelines</strong><br/>
+        Feature engineering, handling class imbalance (SMOTE), and model serialization for inference.
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h4>🔬 Practical Systems</h4>
+      <p>
+        <strong>Deep Learning Prototypes</strong><br/>
+        ArcFace biometric face verification, real-time video streaming, and Power BI enterprise analytics.
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
 
-<!-- ========================================================= -->
-<!--                       WHAT I DO                           -->
-<!-- ========================================================= -->
-
-<div align="center">
-
-## 💡 What I Do
-
-</div>
-
-<table>
-<tr>
-
-<td align="center" width="25%">
-
-<h2>🐍</h2>
-
-<h3>Python</h3>
-
-Data Cleaning<br>
-Feature Engineering<br>
-Pipeline Automation
-
-</td>
-
-<td align="center" width="25%">
-
-<h2>🤖</h2>
-
-<h3>Machine Learning</h3>
-
-Classification & Regression<br>
-SMOTE Imbalance Handling<br>
-Model Serialization (Pickle)
-
-</td>
-
-<td align="center" width="25%">
-
-<h2>👁️</h2>
-
-<h3>Computer Vision</h3>
-
-Biometric Verification<br>
-ArcFace Deep Embeddings<br>
-Low-Light CLAHE Boost
-
-</td>
-
-<td align="center" width="25%">
-
-<h2>📊</h2>
-
-<h3>Data Analytics</h3>
-
-EDA & Outlier Removal<br>
-Business KPI Modeling<br>
-Power BI Dashboards
-
-</td>
-
-</tr>
-</table>
-
----
-
-<!-- ========================================================= -->
-<!--                       TECH STACK                          -->
-<!-- ========================================================= -->
+<!-- ================================================================= -->
+<!--                      TECHNICAL COMPETENCIES                       -->
+<!-- ================================================================= -->
 
 <div align="center">
 
 ## 🛠️ Technical Arsenal
 
-### 💻 Core Languages
-
-<img src="https://skillicons.dev/icons?i=python,js,html,css" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/SQL-0F766E?style=for-the-badge&logo=mysql&logoColor=white"/>
-
 </div>
 
-<br>
-
-<table>
-<tr>
-
-<td width="33%" valign="top" align="center">
-
-### 🤖 Machine Learning & CV
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/ArcFace-9333EA?style=for-the-badge"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/DeepFace-7C3AED?style=for-the-badge"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/SMOTE%20(Imblearn)-2563EB?style=for-the-badge"/>
-
-</td>
-
-<td width="33%" valign="top" align="center">
-
-### 📊 Data Science & Analytics
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/EDA-2563EB?style=for-the-badge"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Feature%20Engineering-0891B2?style=for-the-badge"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Statistical%20Filtering-059669?style=for-the-badge"/>
-
-</td>
-
-<td width="33%" valign="top" align="center">
-
-### 🗄️ Databases & Platforms
-
-<img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Google%20Gemini%20API-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/REST%20APIs-0284C7?style=for-the-badge"/>
-
-</td>
-
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-### 🔧 Tools & Environments
-
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Virtualenv-2563EB?style=flat-square&logo=python&logoColor=white"/>
-
-</div>
-
----
-
-<!-- ========================================================= -->
-<!--                    FEATURED PROJECTS                      -->
-<!-- ========================================================= -->
-
-<div align="center">
-
-## 🚀 Featured Projects
-
-<p>
-A selection of verified machine learning, computer vision, and business analytics projects.
-</p>
-
-</div>
-
-<table>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<h2>👁️ Biometric ATM Face Terminal</h2>
-
-<p>
-Real-time cardless biometric authentication prototype for simulated <strong>ATM terminal security</strong> using ArcFace deep neural embeddings, live OpenCV streaming, MTCNN alignment, and ambient Lux adaptive CLAHE boost.
-</p>
-
-<p>
-🔒 <strong>Features: Anti-crowding multiple-face detection & 3-frame lock</strong>
-</p>
-
-<p>
-<strong>Technologies</strong>
-</p>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/ArcFace-9333EA?style=flat-square"/>
-<img src="https://img.shields.io/badge/DeepFace-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
-
-<br><br>
-
-<a href="https://github.com/San-bytes/AU-Deep-Learning">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h2>📈 Customer Churn Retention</h2>
-
-<p>
-Supervised classification pipeline addressing severe customer churn skew via <strong>SMOTE oversampling</strong> on training data. Evaluated Decision Trees vs. Random Forests with threshold tuning to optimize churner recall.
-</p>
-
-<p>
-🎯 <strong>Impact: Boosted churn recall from 48% to 68% (up to 83% tuned)</strong>
-</p>
-
-<p>
-<strong>Technologies</strong>
-</p>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square"/>
-<img src="https://img.shields.io/badge/SMOTE-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pickle-000000?style=flat-square"/>
-
-<br><br>
-
-<a href="https://github.com/San-bytes/Data-Science">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<h2>🏠 Bengaluru House Price Valuation</h2>
-
-<p>
-Multivariate regression engine predicting residential property prices. Features range-string area parsing, location grouping ($\le 10$ to 'other'), <strong>Mean ± 1σ outlier removal</strong>, and Pickle serialization with JSON inference schema.
-</p>
-
-<p>
-📊 <strong>Validation: 5-Fold ShuffleSplit Cross-Validation (R² ~0.84)</strong>
-</p>
-
-<p>
-<strong>Technologies</strong>
-</p>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pickle-000000?style=flat-square"/>
-
-<br><br>
-
-<a href="https://github.com/San-bytes/ADS-House-Price-Prediction-Model">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h2>📊 Business Analytics Suite</h2>
-
-<p>
-Six-case-study enterprise business intelligence suite covering <strong>IBM HR employee attrition</strong>, Walmart retail performance, financial KPI ratios, and marketing attribution funnels using interactive dashboards and data wrangling.
-</p>
-
-<p>
-📈 <strong>Deliverables: 6 Power BI .pbix Models & Reports</strong>
-</p>
-
-<p>
-<strong>Technologies</strong>
-</p>
-
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/EDA-2563EB?style=flat-square"/>
-
-<br><br>
-
-<a href="https://github.com/San-bytes/Data-Analytics-For-Business">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-<h2>🌤️ AI Weather Intelligence Forecaster</h2>
-
-<p>
-Interactive web application uniting real-time atmospheric telemetry from the <strong>OpenWeather REST API</strong> with the <strong>Google Gemini AI API</strong> to generate dynamic plain-language weather briefings and contextual outdoor recommendations.
-</p>
-
-<p>
-⚡ <strong>Features: Live sensor metrics + generative narrative summaries</strong>
-</p>
-
-<p>
-<strong>Technologies</strong>
-</p>
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat-square&logo=google&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST%20API-0284C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-
-<br><br>
-
-<a href="https://github.com/San-bytes/Weather-Report-App">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h2>🔬 DefectZero (Ongoing Research)</h2>
-
-<p>
-Exploratory research project investigating <strong>few-shot visual anomaly detection</strong> on the MVTec AD industrial benchmark. Exploring patch-level deep feature representations with memory-bank coreset subsampling.
-</p>
-
-<p>
-⚙️ <strong>Status: Active development & benchmark experimentation</strong>
-</p>
-
-<p>
-<strong>Technologies</strong>
-</p>
-
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/PatchCore-7C3AED?style=flat-square"/>
-<img src="https://img.shields.io/badge/MVTec%20AD-059669?style=flat-square"/>
-
-<br><br>
-
-<a href="https://github.com/San-bytes/Capestone-ZeroDefect">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORY-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</td>
-
-</tr>
-
+<table width="100%">
+  <tr>
+    <td width="25%" valign="top">
+      <strong>💻 Languages</strong>
+    </td>
+    <td width="75%">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SQL-00758F?style=flat-square&logo=mysql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>🤖 Machine Learning</strong>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+      <img src="https://img.shields.io/badge/SMOTE%20(Imbalanced--Learn)-2563EB?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Random%20Forest-059669?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Decision%20Trees-10B981?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Regression%20Modeling-0284C7?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Pickle%20Serialization-334155?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>👁️ Computer Vision</strong>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/ArcFace-9333EA?style=flat-square"/>
+      <img src="https://img.shields.io/badge/DeepFace-7C3AED?style=flat-square"/>
+      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MTCNN%20Alignment-4F46E5?style=flat-square"/>
+      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CLAHE%20Night%20Boost-EA580C?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>📊 Data & Analytics</strong>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"/>
+      <img src="https://img.shields.io/badge/EDA-2563EB?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Outlier%20Detection-D97706?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <strong>🔧 Tools & Backend</strong>
+    </td>
+    <td>
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+      <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+      <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Google%20Gemini%20API-4285F4?style=flat-square&logo=google&logoColor=white"/>
+    </td>
+  </tr>
 </table>
 
 ---
 
-<!-- ========================================================= -->
-<!--                    GITHUB STATISTICS                     -->
-<!-- ========================================================= -->
+<!-- ================================================================= -->
+<!--                     FEATURED CASE STUDIES                         -->
+<!-- ================================================================= -->
+
+<div align="center">
+
+## 🚀 Engineering Case Studies
+
+<p>
+Real-world predictive models, computer vision prototypes, and data intelligence workflows.
+</p>
+
+</div>
+
+<!-- CASE STUDY 1: BIOMETRIC ATM TERMINAL -->
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h3>👁️ Cardless Biometric ATM Face Authentication Terminal (Prototype)</h3>
+        <a href="https://github.com/San-bytes/AU-Deep-Learning">
+          <img src="https://img.shields.io/badge/EXPLORE%20CODE-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </div>
+      <p>
+        A real-time cardless biometric security prototype designed to authenticate users at ATM terminals without physical cards. Integrates <strong>ArcFace 512-dimensional deep embeddings</strong> with OpenCV live streaming and multi-layer optical defense mechanisms.
+      </p>
+
+```mermaid
+flowchart LR
+    A["Webcam / OpenCV Stream"] --> B["MTCNN Face Alignment\n(18%-58% Scale Verification)"]
+    B --> C["Night Scan Boost\n(Lux Check < 75 Lux + CLAHE)"]
+    C --> D["ArcFace 512-D Embeddings\n(Deep Metric Representation)"]
+    D --> E["Cosine Similarity Matching\n(Threshold >= 0.60)"]
+    E --> F["3-Frame Security Lock\n(Mitigate Optical Variance)"]
+    F --> G["Terminal Access Granted\n(Speech & UI Feedback)"]
+
+    style A fill:#0F172A,stroke:#3B82F6,stroke-width:1.5px,color:#FFFFFF
+    style B fill:#1E293B,stroke:#60A5FA,stroke-width:1px,color:#FFFFFF
+    style C fill:#1E293B,stroke:#F59E0B,stroke-width:1px,color:#FFFFFF
+    style D fill:#1E293B,stroke:#8B5CF6,stroke-width:1px,color:#FFFFFF
+    style E fill:#1E293B,stroke:#3B82F6,stroke-width:1px,color:#FFFFFF
+    style F fill:#1E293B,stroke:#10B981,stroke-width:1px,color:#FFFFFF
+    style G fill:#065F46,stroke:#34D399,stroke-width:1.5px,color:#FFFFFF
+```
+
+  <ul>
+    <li><strong>Adaptive Low-Light Enhancement:</strong> Converts frames to LAB color space to compute luminance; applies CLAHE (clipLimit=3.5) and dynamic gamma curves when lighting drops below 75 Lux.</li>
+    <li><strong>Anti-Crowding Security:</strong> Suspends authentication instantly if more than one face is detected in the frame.</li>
+    <li><strong>Multi-Frame Confirmation:</strong> Requires 3 consecutive verified frames to mitigate single-frame false triggers.</li>
+  </ul>
+  <p>
+    <strong>Stack:</strong> <code>Python</code> · <code>DeepFace (ArcFace)</code> · <code>OpenCV</code> · <code>MTCNN</code> · <code>Flask</code> · <code>JavaScript</code>
+  </p>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- CASE STUDY 2: CHURN PREDICTION -->
+<table width="100%">
+  <tr>
+    <td style="padding: 16px;">
+      <div style="display: flex; justify-content: space-between; align-items: center;">
+        <h3>📈 Customer Churn Prediction & Retention Engine</h3>
+        <a href="https://github.com/San-bytes/Data-Science">
+          <img src="https://img.shields.io/badge/EXPLORE%20CODE-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+        </a>
+      </div>
+      <p>
+        Subscription business retention model tackling severe target class imbalance. Applied <strong>SMOTE exclusively on training data</strong> to prevent data leakage and evaluated ensemble classifiers against business recall priorities.
+      </p>
+
+```
+[Raw Telecom Data] ➔ [One-Hot Encoding] ➔ [Stratified Train Split] ➔ [SMOTE 50:50 Resampling] ➔ [Random Forest + GridSearchCV] ➔ [Decision Threshold Tuning]
+```
+
+  <table>
+    <tr>
+      <th align="left">Evaluation Metric</th>
+      <th align="center">Baseline Random Forest</th>
+      <th align="center">Random Forest + SMOTE</th>
+      <th align="center">SMOTE + Threshold (0.35)</th>
+    </tr>
+    <tr>
+      <td><strong>Churn Recall (Class 1)</strong></td>
+      <td align="center">48% <em>(missed >50% churners)</em></td>
+      <td align="center"><strong>68% (+20% gain)</strong></td>
+      <td align="center"><strong>83.2% (retention prioritized)</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Overall Accuracy</strong></td>
+      <td align="center">78.3%</td>
+      <td align="center">75.9%</td>
+      <td align="center">71.4%</td>
+    </tr>
+  </table>
+
+  <p>
+    <strong>Key Takeaway:</strong> In subscription churn, missing an at-risk customer costs more than a false alarm. SMOTE combined with custom probability thresholds successfully captured over 83% of churners.
+  </p>
+  <p>
+    <strong>Stack:</strong> <code>Python</code> · <code>Scikit-Learn</code> · <code>Imbalanced-Learn (SMOTE)</code> · <code>Pandas</code> · <code>Matplotlib</code>
+  </p>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- CASE STUDY 3 & 4 (SIDE BY SIDE 2-COLUMN DISPLAY) -->
+<table width="100%">
+  <tr>
+    <!-- Case Study 3 -->
+    <td width="50%" valign="top" style="padding: 16px;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline;">
+        <h4>🏠 Bengaluru Property Valuation Engine</h4>
+        <a href="https://github.com/San-bytes/ADS-House-Price-Prediction-Model">
+          <img src="https://img.shields.io/badge/CODE-2563EB?style=flat-square&logo=github&logoColor=white"/>
+        </a>
+      </div>
+      <p>
+        Multivariate regression system for high-cardinality urban real estate records with rigorous data sanitization.
+      </p>
+      <ul>
+        <li><strong>Range Parsing:</strong> Midpoint calculation for range strings (e.g. <code>2100 - 2850</code>).</li>
+        <li><strong>Outlier Filtering:</strong> Removed price-per-sqft anomalies outside <strong>Mean ± 1 Standard Deviation</strong> per location.</li>
+        <li><strong>Dimensionality Reduction:</strong> Locations with &le; 10 occurrences aggregated to <code>'other'</code>.</li>
+        <li><strong>Validation:</strong> 5-fold ShuffleSplit CV ($R^2 \approx 0.84$). Serialized to <code>pickle</code> + <code>columns.json</code>.</li>
+      </ul>
+      <p>
+        <strong>Stack:</strong> <code>Scikit-Learn</code> · <code>NumPy</code> · <code>Pandas</code> · <code>Pickle</code>
+      </p>
+    </td>
+
+    <!-- Case Study 4 -->
+    <td width="50%" valign="top" style="padding: 16px;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline;">
+        <h4>📊 Enterprise Business Analytics Suite</h4>
+        <a href="https://github.com/San-bytes/Data-Analytics-For-Business">
+          <img src="https://img.shields.io/badge/CODE-2563EB?style=flat-square&logo=github&logoColor=white"/>
+        </a>
+      </div>
+      <p>
+        A collection of 6 operational business intelligence case studies translating enterprise records into strategic insight.
+      </p>
+      <ul>
+        <li><strong>IBM HR Attrition:</strong> Identified employee flight risks correlated with overtime hours, compensation bands, and tenure.</li>
+        <li><strong>Walmart Retail Sales:</strong> Analyzed weekly sales trends, seasonal fluctuations, and promotional markdowns.</li>
+        <li><strong>Finance & Marketing:</strong> Evaluated CAC, conversion funnels, and liquidity ratios across 6 <code>.pbix</code> dashboards.</li>
+      </ul>
+      <p>
+        <strong>Stack:</strong> <code>Power BI</code> · <code>Python</code> · <code>DAX</code> · <code>Pandas</code> · <code>EDA</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<!-- CASE STUDY 5 & RESEARCH TILE -->
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top" style="padding: 16px;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline;">
+        <h4>🌤️ Context-Aware AI Weather Forecaster</h4>
+        <a href="https://github.com/San-bytes/Weather-Report-App">
+          <img src="https://img.shields.io/badge/CODE-2563EB?style=flat-square&logo=github&logoColor=white"/>
+        </a>
+      </div>
+      <p>
+        Web application bridging real-time atmospheric sensor telemetry with LLM narrative generation. Integrates <strong>OpenWeather REST API</strong> with <strong>Google Gemini AI API</strong> to synthesize natural-language weather briefings and contextual outdoor activity suggestions.
+      </p>
+      <p>
+        <strong>Stack:</strong> <code>JavaScript</code> · <code>Google Gemini API</code> · <code>REST API</code> · <code>CSS3</code>
+      </p>
+    </td>
+
+    <td width="50%" valign="top" style="padding: 16px;">
+      <div style="display: flex; justify-content: space-between; align-items: baseline;">
+        <h4>🔬 DefectZero (Ongoing Research)</h4>
+        <a href="https://github.com/San-bytes/Capestone-ZeroDefect">
+          <img src="https://img.shields.io/badge/REPO-64748B?style=flat-square&logo=github&logoColor=white"/>
+        </a>
+      </div>
+      <p>
+        Active research project exploring <strong>few-shot visual anomaly detection</strong> on the MVTec AD industrial benchmark. Investigating patch-level deep feature representations with memory-bank coreset subsampling to detect rare manufacturing defects.
+      </p>
+      <p>
+        <strong>Stack:</strong> <code>PyTorch</code> · <code>PatchCore</code> · <code>Computer Vision</code> · <code>MVTec AD</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+<!-- ================================================================= -->
+<!--                      GITHUB ACTIVITY DASHBOARD                    -->
+<!-- ================================================================= -->
 
 <div align="center">
 
 ## 📊 GitHub Analytics
 
-<br>
+<br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=San-bytes&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=60A5FA&icon_color=2563EB&text_color=C9D1D9" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=San-bytes&show_icons=true&hide_border=false&border_color=2563EB&bg_color=0B132B&title_color=60A5FA&icon_color=38BDF8&text_color=E2E8F0" width="48%"/>
 &nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=San-bytes&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" width="38%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=San-bytes&layout=compact&hide_border=false&border_color=2563EB&bg_color=0B132B&title_color=60A5FA&text_color=E2E8F0" width="38%"/>
 
-<br><br>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=San-bytes&theme=tokyonight&hide_border=true&background=0D1117&ring=2563EB&fire=38BDF8&currStreakLabel=60A5FA" width="60%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=San-bytes&hide_border=false&border=2563EB&background=0B132B&ring=2563EB&fire=38BDF8&currStreakLabel=60A5FA" width="60%"/>
 
 </div>
 
 ---
 
-<!-- ========================================================= -->
-<!--                    CURRENTLY EXPLORING                    -->
-<!-- ========================================================= -->
-
-<div align="center">
-
-## 🧠 Currently Exploring
-
-</div>
-
-<table>
-
-<tr>
-
-<td width="33%" align="center">
-
-<h2>👁️</h2>
-
-<h3>Computer Vision</h3>
-
-Biometrics<br>
-ArcFace Embeddings<br>
-Real-Time Video Feeds
-
-</td>
-
-<td width="33%" align="center">
-
-<h2>🤖</h2>
-
-<h3>Applied ML</h3>
-
-Class Imbalance (SMOTE)<br>
-Feature Engineering<br>
-Tree Ensembles
-
-</td>
-
-<td width="33%" align="center">
-
-<h2>🐍</h2>
-
-<h3>ML Engineering</h3>
-
-Model Serialization<br>
-Modular Pipelines<br>
-Inference Schemas
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="33%" align="center">
-
-<h2>📊</h2>
-
-<h3>Advanced Analytics</h3>
-
-Exploratory Analysis<br>
-KPI Tracking<br>
-Power BI Dashboards
-
-</td>
-
-<td width="33%" align="center">
-
-<h2>🌐</h2>
-
-<h3>Generative AI</h3>
-
-LLM API Integrations<br>
-Context Engineering<br>
-Intelligent Web Apps
-
-</td>
-
-<td width="33%" align="center">
-
-<h2>🔬</h2>
-
-<h3>Anomaly Detection</h3>
-
-Few-Shot Vision<br>
-Patch-Level Features<br>
-MVTec AD Benchmark
-
-</td>
-
-</tr>
-
-</table>
-
----
-
-<!-- ========================================================= -->
-<!--                    OPEN TO WORK                          -->
-<!-- ========================================================= -->
+<!-- ================================================================= -->
+<!--                      OPEN TO OPPORTUNITIES                        -->
+<!-- ================================================================= -->
 
 <div align="center">
 
 ## 💼 Open to Opportunities
 
 <p>
-I'm interested in opportunities where I can apply my skills in
-<strong>Data Science, Machine Learning, Predictive Modeling, Computer Vision, Python Development and Business Intelligence.</strong>
+Actively exploring roles and internships where I can contribute to predictive modeling, computer vision, and machine learning pipelines:
 </p>
 
-<br>
-
-<img src="https://img.shields.io/badge/DATA%20SCIENTIST-0F6CBD?style=for-the-badge&logo=databricks&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/ML%20ENGINEER-2563EB?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/DATA%20ANALYST-0891B2?style=for-the-badge&logo=powerbi&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/AI%20%2F%20CV%20INTERN-7C3AED?style=for-the-badge&logo=googlecloud&logoColor=white"/>
-&nbsp;
-<img src="https://img.shields.io/badge/PYTHON%20DEVELOPER-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<p>
+  <img src="https://img.shields.io/badge/DATA%20SCIENTIST-0F6CBD?style=for-the-badge&logo=databricks&logoColor=white"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/ML%20ENGINEER-2563EB?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/COMPUTER%20VISION%20INTERN-7C3AED?style=for-the-badge&logo=opencv&logoColor=white"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/DATA%20ANALYST-0891B2?style=for-the-badge&logo=powerbi&logoColor=white"/>
+</p>
 
 </div>
 
 ---
 
-<!-- ========================================================= -->
-<!--                    CONNECT WITH ME                       -->
-<!-- ========================================================= -->
+<!-- ================================================================= -->
+<!--                         LET'S CONNECT                             -->
+<!-- ================================================================= -->
 
 <div align="center">
 
 ## 📫 Let's Connect
 
 <p>
-Whether you're a recruiter, engineer, data professional or fellow student — feel free to connect!
+Feel free to reach out to discuss machine learning systems, computer vision research, or data science roles:
 </p>
 
-<br>
-
-<a href="https://www.linkedin.com/in/prasanna-shree-a3b890389/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-&nbsp;
-<a href="https://github.com/San-bytes">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-&nbsp;
-<a href="mailto:prasannashree.a@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=San-bytes&style=flat-square&color=2563EB&label=VISITORS"/>
-
-</div>
-
----
-
-<!-- ========================================================= -->
-<!--                         FOOTER                           -->
-<!-- ========================================================= -->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,35:1E3A8A,70:0F172A,100:020617&height=150&section=footer&animation=fadeIn" width="100%"/>
-
-<h3>⭐ Thanks for visiting my profile!</h3>
-
 <p>
-<strong>Build • Analyze • Model • Innovate 🚀</strong>
+  <a href="https://www.linkedin.com/in/prasanna-shree-a3b890389/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/San-bytes">
+    <img src="https://img.shields.io/badge/GitHub-Follow-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:prasannashree.a@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Direct_Message-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+<br/>
+
+<p style="color: #64748B; font-size: 13px;">
+  <b>PRASANNASHREE B.</b> &nbsp;·&nbsp; MCA in Data Science &nbsp;·&nbsp; Alliance University, Bangalore
+</p>
+
+<p style="color: #94A3B8; font-size: 12px;">
+  <i>Build • Validate • Deploy • Iterate 🚀</i>
 </p>
 
 </div>
